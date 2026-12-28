@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BON-ARC | Architects &amp; Urban Designs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo-link" aria-label="BON-ARC Home">
+        <!-- Replace assets/bon-arc-logo.svg with your own PNG/SVG logo at any time -->
+        <img src="assets/BON-ARC Company Profile_Logo_Main_Black.png" alt="BON-ARC Architects & Urban Designs" class="logo-img" />
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button class="btn btn-primary" data-open-modal="consultation">Book a Consultation &rarr;</button></li>
+        </ul>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-label">Architecture &bull; Urban Design &bull; Project Management</span>
+        <h1>Architecture for Modern Living</h1>
+        <p>Established in 2012, BON-ARC Architectural Designs delivers creative, holistic, and intelligent design solutions from inception through to final handover.</p>
+        <button class="btn btn-primary" data-open-modal="consultation">Book a Consultation &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <div class="container split-grid">
+      <div>
+        <span class="section-label">Our Services</span>
+        <h2 class="section-title">Comprehensive Architecture Services</h2>
+        <p style="color: var(--text-muted); font-size: 0.94rem;">From concept development to completion, we provide fully integrated solutions across industrial, commercial, residential, educational, and civic typologies.</p>
+      </div>
+      <div class="services-cards">
+        <article class="service-card">
+          <img src="assets/Image_001.jpeg" alt="Architectural Design" />
+          <h3>Architectural Design</h3>
+          <p>Innovative, functional, and sustainable structures tailored to client vision and site context.</p>
+          <a href="#projects" class="text-link">Explore Work &rarr;</a>
+        </article>
+        <article class="service-card">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?a0&q=8" alt="Interior Design" />
+          <h3>Interior Design</h3>
+          <p>Refined interior spatial planning, office refurbishments, and enduring material curation.</p>
+          <a href="#projects" class="text-link">Explore Work &rarr;</a>
+        </article>
+        <article class="service-card">
+          <img src="assets/Image_015.jpeg" alt="Urban Design & Town Planning" />
+          <h3>Urban Design</h3>
+          <p>Township establishment, mixed-use precincts, and integrated environmental planning.</p>
+          <a href="#projects" class="text-link">Explore Work &rarr;</a>
+        </article>
+        <article class="service-card">
+          <img src="assets/Arch_007.jpg" alt="Project Management" />
+          <h3>Project Management</h3>
+          <p>Feasibility studies, contract administration, and full-cycle construction oversight.</p>
+          <a href="#projects" class="text-link">Explore Work &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div class="split-grid" style="margin-bottom: 36px;">
+        <div>
+          <span class="section-label">Featured Projects</span>
+          <h2 class="section-title">Selected Works</h2>
+          <p style="color: var(--text-muted); font-size: 0.94rem;">A curated selection of commercial, residential, educational, and urban developments across South Africa and the region.</p>
+        </div>
+        <div>
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="commercial">Commercial &amp; Industrial</button>
+            <button class="filter-btn" data-filter="residential">Residential &amp; Student</button>
+            <button class="filter-btn" data-filter="public">Education &amp; Civic</button>
+            <button class="filter-btn" data-filter="urban">Mixed-Use &amp; Leisure</button>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card" data-category="residential" data-gallery="assets/Image_016.jpeg|assets/Image_017.jpeg|assets/Image_018.jpeg" tabindex="0" role="button" aria-label="Open project carousel at 121 Benmore Gardens">
+              <img src="assets/Image_017.jpeg" alt="Benmore Townhouse Development" />
+              <div class="project-meta">
+                <div>
+                  <h3>Benmore Gardens</h3>
+                  <span>Residential / Sandton</span>
+                </div>
+                <span>&rarr;</span>
+              </div>
+            </article>
+            <article class="project-card" data-category="commercial" data-gallery="assets/Image_003.jpeg|assets/Image_002.jpeg" tabindex="0" role="button" aria-label="Open project carousel at Ziyanda Appliances Factory">
+              <img src="assets/Image_002.jpeg" alt="Afri Foods Supermarket" />
+              <div class="project-meta">
+                <div>
+                  <h3>Afri Foods Supermarket</h3>
+                  <span>Commercial &amp; Recreation</span>
+                </div>
+                <span>&rarr;</span>
+              </div>
+            </article>
+            <article class="project-card" data-category="public" data-gallery="assets/Image_012.jpeg|assets/Image_013.jpeg|assets/Image_010.jpeg|assets/Image_007.jpeg|assets/Image_008.jpeg|assets/Image_006.jpeg|assets/Image_004.jpeg" tabindex="0" role="button" aria-label="Open project carousel at Naledi Library and Offices">
+              <img src="assets/Image_011.jpeg" alt="Smart City Development" />
+              <div class="project-meta">
+                <div>
+                  <h3>Smart City Development</h3>
+                  <span>Residential / President Park</span>
+                </div>
+                <span>&rarr;</span>
+              </div>
+            </article>
+            <article class="project-card" data-category="residential" data-gallery="assets/Image_020.jpeg|assets/Image_021.jpeg" tabindex="0" role="button" aria-label="Open project carousel at Midrand Townhouses">
+              <img src="assets/Image_020.jpeg" alt="Passenger Train Conversion" />
+              <div class="project-meta">
+                <div>
+                  <h3>Passenger Train Conversion</h3>
+                  <span>Residential / Mobile</span>
+                </div>
+                <span>&rarr;</span>
+              </div>
+            </article>
+            <article class="project-card" data-category="urban" data-gallery="assets/Image_026.jpeg|assets/Image_023.jpeg|assets/Image_024.jpeg|assets/Image_025.jpeg|assets/Image_026.jpeg|assets/Image_027.jpeg|assets/Image_028.jpeg" tabindex="0" role="button" aria-label="Open project carousel at Boutique Lodge and Spa">
+              <img src="assets/Image_026.jpeg" alt="Nqamakwe Plaza&amp; Filling Station" />
+              <div class="project-meta">
+                <div>
+                  <h3>Nqamakwe Plaza</h3>
+                  <span>Hospitality &amp; Shopping</span>
+                </div>
+                <span>&rarr;</span>
+              </div>
+            </article>
+            <article class="project-card" data-category="public" data-gallery="assets/Image_022.jpeg" tabindex="0" role="button" aria-label="Open project carousel at Riverlea Primary School">
+              <img src="assets/Image_022.jpeg" alt="Riverlea Primary School" />
+              <div class="project-meta">
+                <div>
+                  <h3>Riverlea Primary School</h3>
+                  <span>Education / Gauteng</span>
+                </div>
+                <span>&rarr;</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Story Section -->
+  <section id="about" class="about-section">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="assets/Arch_002.jpg" alt="BON-ARC Studio Interior" />
+      </div>
+      <div>
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">Designing Meaningful Spaces</h2>
+        <p style="color: var(--text-muted); margin-bottom: 14px;">
+          BON-ARC Architectural Designs is a 100% P.D.I. (Previously Disadvantaged Individuals) owned practice founded in 2012. We are dedicated to delivering innovative architecture that reinforces the Batho Pele principle of putting people first.
+        </p>
+        <p style="color: var(--text-muted);">
+          Every project—regardless of scale or budget—receives hands-on attention under the direct supervision of senior staff members, combining modern CAD/BIM systems with practical, labour-based construction techniques.
+        </p>
+        <div class="about-stats">
+          <div>
+            <div class="stat-value">2012</div>
+            <div class="stat-label">Established</div>
+          </div>
+          <div>
+            <div class="stat-value">100%</div>
+            <div class="stat-label">P.D.I. Owned</div>
+          </div>
+          <div>
+            <div class="stat-value">10+</div>
+            <div class="stat-label">Multidisciplinary Staff</div>
+          </div>
+        </div>
+        <button class="btn btn-outline" data-open-modal="consultation">Work With Our Team &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why BON-ARC -->
+  <section class="pillars-section">
+    <div class="container split-grid">
+      <div>
+        <span class="section-label">Why BON-ARC</span>
+        <h2 class="section-title">A Trusted Architecture Partner</h2>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-item">
+          <h4>Timeless Design</h4>
+          <p>Quality architecture that stimulates interest through innovative space and proportion.</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Material Integrity</h4>
+          <p>Sensible selection of materials ensuring durability, sustainability, and comfort.</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Senior Oversight</h4>
+          <p>Meticulous detailing and quality maintenance guided directly by experienced architects.</p>
+        </div>
+        <div class="pillar-item">
+          <h4>Lasting Value</h4>
+          <p>Integrated environmental and development planning that enhances community value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & Newsletter Banner -->
+  <section id="contact" class="cta-banner">
+    <div class="cta-left">
+      <span class="section-label" style="color: #d8be98;">Let's Build Together</span>
+      <h2 class="section-title">Start Your Project</h2>
+      <p>Have a commercial, residential, industrial, or public sector development in mind? Reach out to discuss your vision.</p>
+      <button class="btn btn-primary" data-open-modal="consultation">Contact Us &rarr;</button>
+    </div>
+    <div class="cta-right">
+      <span class="section-label">Stay In Touch</span>
+      <h2 class="section-title" style="font-size: 2rem;">Join Our Newsletter</h2>
+      <p style="color: var(--text-muted); font-size: 0.9rem;">Receive updates on upcoming developments like Ndabakazi Junction and studio insights.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit" class="btn btn-primary">Subscribe &rarr;</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/BON-ARC Company Profile_Logo_Main.png" alt="BON-ARC Architects & Urban Designs" class="footer-logo" />
+          <p style="font-size: 0.86rem; color: #b8b2a8; max-width: 280px;">
+            22 Donald Street, Chrisville,<br />Johannesburg South, South Africa
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Specialisations</h4>
+          <ul>
+            <li>Architectural Design</li>
+            <li>Interior Design</li>
+            <li>Urban Design</li>
+            <li>Town Planning</li>
+            <li>Project Management</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Tel: +27 (0)76 609 2576</li>
+            <li>Mobile: +27 (0)81 599 8404</li>
+            <li>Fax: +27 086 676 5956</li>
+            <li><a href="mailto:archie@bon-arc.co.za">archie@bon-arc.co.za</a></li>
+            <li><a href="mailto:bonarc6@gmail.com">bonarc6@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 BON-ARC Architects &amp; Urban Designs. All Rights Reserved.</span>
+        <span>www.bon-arc.co.za</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Consultation Modal -->
+  <div class="modal-overlay" id="consultationModal">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <span class="section-label">Consultation</span>
+      <h2 class="section-title" style="font-size: 2rem;">Book a Consultation</h2>
+      <form id="consultationForm">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" required placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="you@example.com" />
+        </div>
+        <div class="form-group">
+          <label for="projectType">Project Typology</label>
+          <select id="projectType">
+            <option>Commercial / Industrial</option>
+            <option>Residential / Townhouse</option>
+            <option>Education / Civic Facility</option>
+            <option>Urban Design / Town Planning</option>
+            <option>Interior Design / Refurbishment</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="details">Project Brief</label>
+          <textarea id="details" rows="4" placeholder="Tell us about your site, scope, and timeline..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Submit Inquiry &rarr;</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Project Image Carousel -->
+  <div class="modal-overlay project-modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-box project-modal-box">
+      <button class="modal-close" id="projectModalClose" aria-label="Close project carousel">&times;</button>
+      <img class="project-modal-image" id="projectModalImage" src="" alt="" />
+      <span class="section-label" id="projectModalCategory"></span>
+      <h2 class="section-title" id="projectModalTitle"></h2>
+      <p class="project-modal-location" id="projectModalLocation"></p>
+      <div class="project-carousel-controls">
+        <button type="button" id="projectPrevious" aria-label="Previous project image">&larr; Previous</button>
+        <span id="projectCarouselPosition" aria-live="polite"></span>
+        <button type="button" id="projectNext" aria-label="Next project image">Next &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" title="Back to top">&uarr;</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
